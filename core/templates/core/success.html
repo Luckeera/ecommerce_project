@@ -1,0 +1,22 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+<div class="flex flex-col items-center justify-center py-20 text-center">
+    <div class="bg-green-100 p-6 rounded-full mb-6">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+        </svg>
+    </div>
+    <h1 class="text-4xl font-black text-gray-900 mb-2">Pedido Confirmado!</h1>
+    <p class="text-gray-600 text-lg mb-8 max-w-md">Obrigado por sua compra! Seu pedido foi processado com sucesso e em breve você receberá as informações de rastreio.</p>
+    <a href="{% url 'home' %}" class="bg-slate-900 text-white px-8 py-3 rounded-xl font-bold hover:bg-slate-800 transition shadow-lg shadow-slate-200">
+        Voltar para a Loja
+    </a>
+</div>
+
+<script>
+    // Limpar o carrinho ao chegar na página de sucesso
+    localStorage.removeItem('cart');
+    document.getElementById('cart-count').innerText = '0';
+</script>
+{% endblock %}

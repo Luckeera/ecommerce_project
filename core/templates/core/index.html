@@ -1,0 +1,14 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+<div class="mb-8">
+    <h1 class="text-3xl font-extrabold text-gray-900">Nossos Produtos</h1>
+    <p class="text-gray-600">As melhores tecnologias para o seu setup.</p>
+</div>
+
+<div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+    <div class="animate-pulse col-span-full text-center text-gray-400 py-20">
+        Carregando produtos incríveis...
+    </div>
+</div>
+{% endblock %}
